@@ -1,0 +1,9 @@
+config/__pycache__
+hw1/__pycache__
+hw2/__pycache__
+hw3/__pycache__
+hw4/__pycache__
+hw4_cars/__pycache__
+hw4_days/__pycache__
+hw4_headphones/__pycache__
+db.sqlite3
