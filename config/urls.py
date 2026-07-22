@@ -26,6 +26,7 @@ urlpatterns = [
     path('hw4_cars/', include('hw4_cars.urls')),
     path('hw4_days/', include('hw4_days.urls')),
     path('hw4_headphones/',  include('hw4_headphones.urls')),
+    path('hw5/', include('hw5.urls'))
     
 
 

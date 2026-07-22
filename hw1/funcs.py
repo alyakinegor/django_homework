@@ -10,7 +10,7 @@ def data(request):
     return HttpResponse(f"Текущая дата: {res}")
 
 def base(request):
-    return HttpResponse('Домашняя работа на 2.07.26')
+    return HttpResponse('Домашние работы')
 
 def table(request):
     res = ''
